@@ -1,1 +1,21 @@
-{}
+{
+  "practice/sql/easy/easy-select-001/solution.sql": "5f677370149460122507f6ec31baf57f0a36ac29fc95b5e71491a7cf4c6eb3b8",
+  "practice/sql/easy/easy-select-002/solution.sql": "c038e74d6e2b3743e9440b90ba141bf16fbeeeb00bae36931c5f1704b08c4ff8",
+  "practice/sql/easy/easy-where-001/solution.sql": "b1cf18b3d81fd1ac80b2c7931e122353f00d64608494cda12eda3d6fd2f4e1d9",
+  "practice/sql/easy/easy-like-001/solution.sql": "e07286fc4de2f63cdb983dae64fed3e02c466bc3f9315f9c522ef782f18f531b",
+  "practice/sql/easy/easy-limit-002/solution.sql": "648be9a94f0f211245d46089114b6c58a866e7d3cacc463fa9298bc7d5ef5455",
+  "practice/sql/easy/easy-distinct-006/solution.sql": "38b037569d76f94cb85db78e5c16d5bb8bf4b036a7af90a8332a1510d896aa14",
+  "practice/sql/easy/easy-count-001/solution.sql": "0bd9efc235576945943647c991566b96795b60790539260e7bf6684722b30a50",
+  "practice/sql/easy/easy-sum-001/solution.sql": "89eb328257d640c0cfa18c9533baf1505d0b3753358c29e10c8a27464feb40ba",
+  "practice/sql/easy/easy-avg-001/solution.sql": "53b066a5284d831a4d514ccc787f01aaf9f3726be3af3a5798df93445221fe3f",
+  "practice/sql/medium/medium-join-001/solution.sql": "0305f28f8bdaa77c2fb1b298af0861dd25cf387c81d37251db0dae1bad51dc10",
+  "practice/sql/medium/medium-leftjoin-031/solution.sql": "60e40c8e23de742269e53f5944a8e28e6f1aa54c79784b6585eff008eb510853",
+  "practice/sql/medium/medium-groupby-027/solution.sql": "f6c14af210c8fa205b261d09b1dd447a82e090618ccc23f5d65fedd8d753114a",
+  "practice/sql/medium/medium-having-019/solution.sql": "c85c950af344f48d31b07efb9538d9bf2fa5c327b9f58bd96fd90096a47d1f3a",
+  "practice/sql/medium/medium-case-124/solution.sql": "ee8528fdab65202b0d21b50b9c934f316379dbdc24ec12d4a138142ec605ff02",
+  "practice/sql/medium/medium-subquery-103/solution.sql": "4f9c43ee7d35a0fa1ca1c6f18d29f9309f76764c26c3edf2d042b395fe0b24b0",
+  "practice/sql/medium/medium-coalesce-040/solution.sql": "6cdc30e6d556d610efcc2b9b1cfec300e044492696c2dfd549277a6a5c1609b6",
+  "practice/sql/medium/medium-datefunction-045/solution.sql": "cf6a385651ebbfd6c1bc1e7ce7084c9244dced9d84a12fc4374315d29a21328f",
+  "practice/sql/medium/medium-union-175/solution.sql": "620b840c32df3b032135a4dcba5aa95d660dad32cdb5a4b4edac03cf552b13fc",
+  "practice/sql/medium/medium-agg-127/solution.sql": "a90bf30f371d6e2ccdf0dc7a11d069d4d397157015d4f19e1f696cd86b1a85b8"
+}
