@@ -4,14 +4,15 @@ Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.
 
 <!-- xomdata:stats:start -->
 
-**19** problems solved on [Xom Data](https://xomdata.com/practice).
+**20** problems solved on [Xom Data](https://xomdata.com/practice).
 
 | Topic | &nbsp;&nbsp;&nbsp;Easy&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;Medium&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;Hard&nbsp;&nbsp;&nbsp; | Nightmare | &nbsp;&nbsp;Total&nbsp;&nbsp; |
 |---|:---:|:---:|:---:|:---:|:---:|
-| SQL | 9 | 10 | 0 | 0 | 19 |
+| SQL | 10 | 10 | 0 | 0 | 20 |
 
 **Recently solved**
 
+- [easy-orderby-001](https://xomdata.com/practice/easy-orderby-001) · Easy · 2026-12-10
 - [medium-agg-127](https://xomdata.com/practice/medium-agg-127) · Medium · 2026-12-10
 - [medium-union-175](https://xomdata.com/practice/medium-union-175) · Medium · 2026-12-10
 - [medium-datefunction-045](https://xomdata.com/practice/medium-datefunction-045) · Medium · 2026-12-10
@@ -21,9 +22,8 @@ Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.
 - [medium-having-019](https://xomdata.com/practice/medium-having-019) · Medium · 2026-12-10
 - [medium-groupby-027](https://xomdata.com/practice/medium-groupby-027) · Medium · 2026-12-10
 - [medium-leftjoin-031](https://xomdata.com/practice/medium-leftjoin-031) · Medium · 2026-12-09
-- [medium-join-001](https://xomdata.com/practice/medium-join-001) · Medium · 2026-12-09
 
-_Synced 19 solutions · last update 2026-12-10_
+_Synced 20 solutions · last update 2026-12-10_
 
 <!-- xomdata:stats:end -->
 

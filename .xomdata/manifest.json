@@ -17,5 +17,6 @@
   "practice/sql/medium/medium-coalesce-040/solution.sql": "6cdc30e6d556d610efcc2b9b1cfec300e044492696c2dfd549277a6a5c1609b6",
   "practice/sql/medium/medium-datefunction-045/solution.sql": "cf6a385651ebbfd6c1bc1e7ce7084c9244dced9d84a12fc4374315d29a21328f",
   "practice/sql/medium/medium-union-175/solution.sql": "620b840c32df3b032135a4dcba5aa95d660dad32cdb5a4b4edac03cf552b13fc",
-  "practice/sql/medium/medium-agg-127/solution.sql": "a90bf30f371d6e2ccdf0dc7a11d069d4d397157015d4f19e1f696cd86b1a85b8"
+  "practice/sql/medium/medium-agg-127/solution.sql": "a90bf30f371d6e2ccdf0dc7a11d069d4d397157015d4f19e1f696cd86b1a85b8",
+  "practice/sql/easy/easy-orderby-001/solution.sql": "36ce494bad301f08e8070b646ce3488af93ac28ac330ee4cdba908503cb382f1"
 }
