@@ -18,5 +18,8 @@
   "practice/sql/medium/medium-datefunction-045/solution.sql": "cf6a385651ebbfd6c1bc1e7ce7084c9244dced9d84a12fc4374315d29a21328f",
   "practice/sql/medium/medium-union-175/solution.sql": "620b840c32df3b032135a4dcba5aa95d660dad32cdb5a4b4edac03cf552b13fc",
   "practice/sql/medium/medium-agg-127/solution.sql": "a90bf30f371d6e2ccdf0dc7a11d069d4d397157015d4f19e1f696cd86b1a85b8",
-  "practice/sql/easy/easy-orderby-001/solution.sql": "36ce494bad301f08e8070b646ce3488af93ac28ac330ee4cdba908503cb382f1"
+  "practice/sql/easy/easy-orderby-001/solution.sql": "36ce494bad301f08e8070b646ce3488af93ac28ac330ee4cdba908503cb382f1",
+  "practice/sql/hard/hard-topn-001/solution.sql": "df670329d658aec62ebb979863ed4a8c5ae8700be01de07de2f998cc5340a03b",
+  "practice/sql/hard/hard-frame-001/solution.sql": "97c9f4fa27694304664e18f8b06c3b80f9ce1f029a0491c10b8e6ebb15132f7e",
+  "practice/sql/hard/hard-pivot-001/solution.sql": "6bfd7c41d531d642a36af7ff50ce3c94f7d10f3a9a84abedc318e5576ca316b0"
 }

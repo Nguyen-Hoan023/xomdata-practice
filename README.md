@@ -4,14 +4,17 @@ Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.
 
 <!-- xomdata:stats:start -->
 
-**20** problems solved on [Xom Data](https://xomdata.com/practice).
+**23** problems solved on [Xom Data](https://xomdata.com/practice).
 
 | Topic | &nbsp;&nbsp;&nbsp;Easy&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;Medium&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;Hard&nbsp;&nbsp;&nbsp; | Nightmare | &nbsp;&nbsp;Total&nbsp;&nbsp; |
 |---|:---:|:---:|:---:|:---:|:---:|
-| SQL | 10 | 10 | 0 | 0 | 20 |
+| SQL | 10 | 10 | 3 | 0 | 23 |
 
 **Recently solved**
 
+- [hard-pivot-001](https://xomdata.com/practice/hard-pivot-001) · Hard · 2026-12-11
+- [hard-frame-001](https://xomdata.com/practice/hard-frame-001) · Hard · 2026-12-11
+- [hard-topn-001](https://xomdata.com/practice/hard-topn-001) · Hard · 2026-12-11
 - [easy-orderby-001](https://xomdata.com/practice/easy-orderby-001) · Easy · 2026-12-10
 - [medium-agg-127](https://xomdata.com/practice/medium-agg-127) · Medium · 2026-12-10
 - [medium-union-175](https://xomdata.com/practice/medium-union-175) · Medium · 2026-12-10
@@ -19,11 +22,8 @@ Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.
 - [medium-coalesce-040](https://xomdata.com/practice/medium-coalesce-040) · Medium · 2026-12-10
 - [medium-subquery-103](https://xomdata.com/practice/medium-subquery-103) · Medium · 2026-12-10
 - [medium-case-124](https://xomdata.com/practice/medium-case-124) · Medium · 2026-12-10
-- [medium-having-019](https://xomdata.com/practice/medium-having-019) · Medium · 2026-12-10
-- [medium-groupby-027](https://xomdata.com/practice/medium-groupby-027) · Medium · 2026-12-10
-- [medium-leftjoin-031](https://xomdata.com/practice/medium-leftjoin-031) · Medium · 2026-12-09
 
-_Synced 20 solutions · last update 2026-12-10_
+_Synced 23 solutions · last update 2026-12-11_
 
 <!-- xomdata:stats:end -->
 
