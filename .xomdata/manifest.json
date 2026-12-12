@@ -50,5 +50,11 @@
   "practice/python/easy/pd-fill-missing/solution.py": "0e1b362a98e83b88eaf0929da405221e7b8094b28d98fbf921e541813973391f",
   "practice/python/easy/pd-drop-missing-rows/solution.py": "c4fc09216dab40ac8f42f6eed3a0058443eaec06167bc12729115489ea8f81b8",
   "practice/python/easy/pd-keep-latest/solution.py": "23b1834ae0dda63ee35aefffce077fb892a6691a6907622b4c35ca9c7ac6b0e8",
-  "practice/python/easy/pd-clean-text/solution.py": "8bc31395640f80b347d15d7c8a43e651cbd17978fcca71db601675f99a4bf80f"
+  "practice/python/easy/pd-clean-text/solution.py": "8bc31395640f80b347d15d7c8a43e651cbd17978fcca71db601675f99a4bf80f",
+  "practice/python/easy/pd-revenue-column/solution.py": "23fec8616f32b79599feac1df85d2177bc3e787883080016a03a3a6cad9d0750",
+  "practice/python/easy/pd-map-labels/solution.py": "35cbc5249c547fd17eb8334b5abdb77765ca9753a13e2db86578237535ce3a4d",
+  "practice/python/easy/pd-flag-threshold/solution.py": "96b5e6882ca2072f9c49da30a348a93075f3ac2b2f72e37169a3b9937a481c78",
+  "practice/python/easy/pd-round-column/solution.py": "6e4b7007e93af7e5b966c46ced3aad263862ce7368a00c2a4871bc61553fae2b",
+  "practice/python/easy/pd-text-to-number/solution.py": "ae39625b2773a97165159ad93ee36e3e7e496f740e4d622058166665a6da634e",
+  "practice/python/easy/pd-group-sum/solution.py": "6a5bfa183007722c2e3498a1d01913462fbbbbeb7cbe6f746549ec396cfd9f7f"
 }
