@@ -4,26 +4,27 @@ Solutions I wrote while practicing SQL and Python on [Xom Data](https://xomdata.
 
 <!-- xomdata:stats:start -->
 
-**23** problems solved on [Xom Data](https://xomdata.com/practice).
+**52** problems solved on [Xom Data](https://xomdata.com/practice).
 
 | Topic | &nbsp;&nbsp;&nbsp;Easy&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;Medium&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;Hard&nbsp;&nbsp;&nbsp; | Nightmare | &nbsp;&nbsp;Total&nbsp;&nbsp; |
 |---|:---:|:---:|:---:|:---:|:---:|
-| SQL | 10 | 10 | 3 | 0 | 23 |
+| Python | 23 | 4 | 0 | 0 | 27 |
+| SQL | 10 | 10 | 5 | 0 | 25 |
 
 **Recently solved**
 
-- [hard-pivot-001](https://xomdata.com/practice/hard-pivot-001) · Hard · 2026-12-11
-- [hard-frame-001](https://xomdata.com/practice/hard-frame-001) · Hard · 2026-12-11
-- [hard-topn-001](https://xomdata.com/practice/hard-topn-001) · Hard · 2026-12-11
-- [easy-orderby-001](https://xomdata.com/practice/easy-orderby-001) · Easy · 2026-12-10
-- [medium-agg-127](https://xomdata.com/practice/medium-agg-127) · Medium · 2026-12-10
-- [medium-union-175](https://xomdata.com/practice/medium-union-175) · Medium · 2026-12-10
-- [medium-datefunction-045](https://xomdata.com/practice/medium-datefunction-045) · Medium · 2026-12-10
-- [medium-coalesce-040](https://xomdata.com/practice/medium-coalesce-040) · Medium · 2026-12-10
-- [medium-subquery-103](https://xomdata.com/practice/medium-subquery-103) · Medium · 2026-12-10
-- [medium-case-124](https://xomdata.com/practice/medium-case-124) · Medium · 2026-12-10
+- [pd-clean-text](https://xomdata.com/practice/pd-clean-text) · Easy · 2026-12-12
+- [pd-keep-latest](https://xomdata.com/practice/pd-keep-latest) · Easy · 2026-12-12
+- [pd-drop-missing-rows](https://xomdata.com/practice/pd-drop-missing-rows) · Easy · 2026-12-12
+- [pd-fill-missing](https://xomdata.com/practice/pd-fill-missing) · Easy · 2026-12-12
+- [pd-missing-count](https://xomdata.com/practice/pd-missing-count) · Easy · 2026-12-12
+- [pd-count-matching](https://xomdata.com/practice/pd-count-matching) · Easy · 2026-12-12
+- [pd-sort-top-n](https://xomdata.com/practice/pd-sort-top-n) · Easy · 2026-12-12
+- [pd-filter-isin](https://xomdata.com/practice/pd-filter-isin) · Easy · 2026-12-12
+- [pd-filter-two-conditions](https://xomdata.com/practice/pd-filter-two-conditions) · Easy · 2026-12-12
+- [pd-filter-threshold](https://xomdata.com/practice/pd-filter-threshold) · Easy · 2026-12-12
 
-_Synced 23 solutions · last update 2026-12-11_
+_Synced 52 solutions · last update 2026-12-12_
 
 <!-- xomdata:stats:end -->
 
